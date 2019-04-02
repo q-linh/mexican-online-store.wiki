@@ -1,6 +1,7 @@
 Welcome to the mexican-online-store wiki!
 
 Figure 1: About us Page: giving information about the store.
+
 Figure 2: Products Page: displaying products of the store. 
 Figure 3: Single Product Page: When the user clicks the product, the single product page appears.
 Figure 4: The Cook Book Page: This page is for back-end users to add new recipes, attracting more customers to the website.
