@@ -44,9 +44,3 @@ Welcome to the mexican-online-store wiki!
 
 ![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2013.15.31.png)
 
-
-**Figure 10: Storefront Sticky Add to Cart: The Add-to-Cart bar will appear when the customers scroll down the page.**
-
-**Figure 11: Storefront Product Sharing: When the customers are on the single product page, they can share the product using social sharing tools.**
-
-**Figure 12: Storefront Product Pagination: The users can easily move to the previous or next product page by clicking the links on the left and the right.**
