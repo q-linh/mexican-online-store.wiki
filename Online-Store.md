@@ -1,6 +1,7 @@
 Welcome to the mexican-online-store wiki!
 
 Figure 1: About us page: giving information about the store.
+
 !["About Us" page ](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot.png)
 
 Figure 2: Products page: displaying products of the store. 
