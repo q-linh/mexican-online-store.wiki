@@ -1,6 +1,4 @@
-Welcome to the mexican-online-store wiki!
-
-**Figure 1: About us page: giving information about the store.**
+**Figure 1: About us page: providing information about the store.**
 
 !["About Us" page ](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot.png)
 
@@ -10,7 +8,7 @@ Welcome to the mexican-online-store wiki!
 ![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2012.56.27.png)
 
 
-**Figure 3: Single Product page: When the user clicks the product, the single product page appears.**
+**Figure 3: Single Product page: display detailed information of a single product.**
 
 ![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2012.57.59.png)
 
@@ -35,7 +33,7 @@ Welcome to the mexican-online-store wiki!
 ![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2013.03.45.png)
 
 
-**Figure 8: View Cart page: After the customers choose the products, they can view the cart and check all the products.**
+**Figure 8: View Cart page: Display all the items in the cart with their associated prices.**
 
 ![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-04%20at%2019.51.10.png)
 
