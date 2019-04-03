@@ -37,10 +37,10 @@ Welcome to the mexican-online-store wiki!
 
 **Figure 8: View Cart page: After the customers choose the products, they can view the cart and check all the products.**
 
-![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2013.10.10.png)
+![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-04%20at%2019.51.10.png)
 
 
 **Figure 9: Check out page: This page is for the customers to fill in their detail and make payment. The payment option is PayPal.**
 
-![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-01%20at%2013.15.31.png)
+![](https://github.com/Q-Linh/mexican-online-store/blob/master/OnlineShopImages/Swinburne_ProblemICT-%20SEM%202%202017_Screen%20Shot%202017-11-04%20at%2019.52.43.png)
 
